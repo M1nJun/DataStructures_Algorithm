@@ -1,4 +1,4 @@
-from CustomQueue import CustomQueue
+from CustomQueue_Array import CustomQueue
 from typing import Optional
 
 # Definition for a binary tree node.
